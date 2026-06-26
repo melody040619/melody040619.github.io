@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>金珉奎崔勝哲大老婆 | 個人電子名片</title>
+  <meta name="description" content="金珉奎崔勝哲大老婆的單頁個人介紹網站，包含雙語切換、深淺色主題、SEVENTEEN 應援色系、興趣與聯絡資訊。" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="theme-dark">
+  <canvas id="sparkCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="回到首頁">
+      <span class="brand-mark">SVT</span>
+      <span>
+        <strong data-i18n="brandName">金珉奎崔勝哲大老婆</strong>
+        <small data-i18n="brandRole">追星與創意玩家</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#milestones" data-i18n="navMilestones">事蹟</a>
+      <a href="#projects" data-i18n="navProjects">作品</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="sun" aria-hidden="true"></span>
+      </button>
+      <button class="pill-button" id="languageToggle" type="button">中 / EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">Rose Quartz / Serenity</p>
+        <h1 class="reveal" data-i18n="heroTitle">把追星熱情、攝影快門、球場節奏與特效妝，變成閃閃發光的日常。</h1>
+        <p class="hero-lead reveal" data-i18n="heroLead">
+          你好，我是金珉奎崔勝哲大老婆。喜歡 SEVENTEEN、攝影、球類運動、特效化妝和當志工，擅長把應援色、舞台氛圍與創意妝容混在一起，做出很有記憶點的自我介紹。
+        </p>
+        <div class="hero-actions reveal">
+          <a class="primary-link" href="#projects" data-i18n="heroCta">查看精選內容</a>
+          <a class="ghost-link" href="#contact" data-i18n="heroContact">取得聯絡方式</a>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal" aria-label="抽象人物主視覺">
+        <div class="orb orb-a"></div>
+        <div class="orb orb-b"></div>
+        <div class="portrait">
+          <div class="portrait-glass">
+            <span class="scanline"></span>
+            <div class="avatar-head"></div>
+            <div class="avatar-body"></div>
+            <div class="data-chip chip-1">SVT</div>
+            <div class="data-chip chip-2">CAM</div>
+            <div class="data-chip chip-3">SFX</div>
+          </div>
+        </div>
+        <div class="hero-metrics">
+          <article>
+            <span class="metric-number" data-count="128">0</span>
+            <small data-i18n="metricOne">收藏小卡</small>
+          </article>
+          <article>
+            <span class="metric-number" data-count="7">0</span>
+            <small data-i18n="metricTwo">擅長球類</small>
+          </article>
+          <article>
+            <span class="metric-number" data-count="98">0</span>
+            <small data-i18n="metricThree">妝容完成度</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-grid" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
+        <h2 data-i18n="aboutTitle">關於我</h2>
+        <p data-i18n="aboutText">
+          我是一個會在歌單、相機、球場、志工服務和化妝桌之間切換頻道的人。喜歡研究舞台概念、拍攝日常光影、練習球類技巧，也會用特效化妝做出傷痕、寶石、異色肌理等造型。
+        </p>
+      </div>
+
+      <div class="profile-card reveal">
+        <div class="card-topline">
+          <span data-i18n="profileStatus">目前狀態</span>
+          <strong data-i18n="profileAvailable">正在準備下一次應援企劃</strong>
+        </div>
+        <ul class="facts-list">
+          <li><span data-i18n="factLocationLabel">所在地</span><strong data-i18n="factLocation">台灣 / 演唱會場館附近出沒</strong></li>
+          <li><span data-i18n="factFocusLabel">喜歡的氛圍</span><strong data-i18n="factFocus">粉晶色燈海、寧靜藍漸層、鑽石閃光</strong></li>
+          <li><span data-i18n="factInterestLabel">興趣</span><strong data-i18n="factInterest">追星、攝影、球類運動、特效化妝、當志工</strong></li>
+        </ul>
+      </div>
+
+      <div class="skill-cloud reveal">
+        <span>SEVENTEEN</span>
+        <span>CARAT Mood</span>
+        <span>Rose Quartz</span>
+        <span>Serenity</span>
+        <span>攝影構圖</span>
+        <span>球類運動</span>
+        <span>特效化妝</span>
+        <span>志工服務</span>
+        <span>應援企劃</span>
+      </div>
+    </section>
+
+    <section class="section" id="milestones">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="milestoneEyebrow">Milestones</p>
+        <h2 data-i18n="milestoneTitle">虛構事蹟</h2>
+        <p data-i18n="milestoneText">以下內容皆為示範資料，用來呈現電子名片可承載的敘事層次。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span>2026</span>
+          <h3 data-i18n="mileOneTitle">完成 SEVENTEEN 主題應援手帳</h3>
+          <p data-i18n="mileOneText">用 Rose Quartz 與 Serenity 做成每月版面，整理歌單、舞台截圖與演唱會待辦。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2025</span>
+          <h3 data-i18n="mileTwoTitle">加入校內球類聯賽</h3>
+          <p data-i18n="mileTwoText">排球、籃球都想嘗試，最享受團隊默契突然接上的那一秒。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2024</span>
+          <h3 data-i18n="mileThreeTitle">完成特效妝挑戰</h3>
+          <p data-i18n="mileThreeText">練習裂紋寶石妝、舞台亮片妝與仿傷妝，拍成短影音記錄進步。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="projectsEyebrow">Selected Work</p>
+        <h2 data-i18n="projectsTitle">精選內容</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-visual visual-one"></div>
+          <p data-i18n="projectOneTag">追星企劃</p>
+          <h3 data-i18n="projectOneTitle">Carat Mood Board</h3>
+          <span data-i18n="projectOneText">用粉晶粉與寧靜藍整理舞台截圖、歌詞片段與穿搭靈感。</span>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-two"></div>
+          <p data-i18n="projectTwoTag">球類運動</p>
+          <h3 data-i18n="projectTwoTitle">Court Energy Log</h3>
+          <span data-i18n="projectTwoText">記錄練球節奏、命中率、接發球狀態和賽後心情。</span>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-three"></div>
+          <p data-i18n="projectThreeTag">特效化妝</p>
+          <h3 data-i18n="projectThreeTitle">SFX Vanity Lab</h3>
+          <span data-i18n="projectThreeText">收集仿傷、亮片、異色皮膚與寶石妝的練習紀錄。</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+        <h2 data-i18n="contactTitle">聯絡我</h2>
+        <p data-i18n="contactText">想聊 SEVENTEEN、約拍、約球、交換妝容靈感、一起當志工，或做下一次應援企劃，都可以從這裡找到我。</p>
+      </div>
+
+      <div class="contact-panel reveal">
+        <a href="mailto:carat.bigwife@example.com">carat.bigwife@example.com</a>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Behance">Behance</a>
+          <a href="#" aria-label="GitHub">GitHub</a>
+        </div>
+        <p data-i18n="footerNote">© 2026 金珉奎崔勝哲大老婆。此網站內容為示範用電子名片。</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
